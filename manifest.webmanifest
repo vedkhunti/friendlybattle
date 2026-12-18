@@ -1,0 +1,18 @@
+{
+  "name": "FRIENDLY BATTLE",
+  "short_name": "Friendly Battle",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#050a14",
+  "theme_color": "#08111f",
+  "description": "Solo arena and private 1v1 battles with friends.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
